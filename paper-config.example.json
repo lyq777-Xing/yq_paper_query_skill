@@ -1,0 +1,34 @@
+{
+  "user": {
+    "name": "",
+    "institution": "",
+    "orcid": "",
+    "field_of_study": [],
+    "language_preference": "zh",
+    "auto_translate_title": true,
+    "auto_summarize": true
+  },
+  "api_keys": {
+    "semantic_scholar": "",
+    "ieee": "",
+    "elsevier_scopus": ""
+  },
+  "preferences": {
+    "databases": ["arxiv", "semantic_scholar", "dblp", "pubmed", "ieee", "acm"],
+    "fallback_databases": ["google_scholar", "openalex", "core"],
+    "min_venue_tier": {
+      "ccf": "C",
+      "cas_jcr": "Q3",
+      "sci": "Q3"
+    },
+    "max_results": 30,
+    "sort_by": "relevance",
+    "year_range": null,
+    "language": ["en"],
+    "output": {
+      "format": "markdown",
+      "save_to_file": true,
+      "show_links": true
+    }
+  }
+}
