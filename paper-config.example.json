@@ -2,6 +2,7 @@
   "user": {
     "name": "",
     "institution": "",
+    "email": "",
     "orcid": "",
     "field_of_study": [],
     "language_preference": "zh",
@@ -14,8 +15,8 @@
     "elsevier_scopus": ""
   },
   "preferences": {
-    "databases": ["arxiv", "semantic_scholar", "dblp", "pubmed", "ieee", "acm"],
-    "fallback_databases": ["google_scholar", "openalex", "core"],
+    "databases": ["semantic_scholar", "openalex", "arxiv", "dblp", "pubmed", "pubscholar", "ieee", "acm"],
+    "fallback_databases": ["google_scholar", "core"],
     "min_venue_tier": {
       "ccf": "C",
       "cas_jcr": "Q3",
@@ -24,7 +25,7 @@
     "max_results": 30,
     "sort_by": "relevance",
     "year_range": null,
-    "language": ["en"],
+    "language": ["en", "zh"],
     "output": {
       "format": "markdown",
       "save_to_file": true,
